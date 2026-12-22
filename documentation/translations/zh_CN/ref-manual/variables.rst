@@ -4357,6 +4357,34 @@
    :term:`LABELS`
       自动配置的目标列表。用法见 :ref:`ref-classes-grub-efi`。
 
+   :term:`LAYER_FRAGMENT_RECOMMENDS_ANY`
+      可在 :ref:`structure-conf-layer.conf` 文件中设置 :term:`LAYER_FRAGMENT_RECOMMENDS_ANY` 变量，
+      其中包含一个推荐的 :term:`configuration fragments <Configuration Fragment>` 列表，当定义它的层被启用
+      （即被添加到 :term:`BBLAYERS`）时，这些片段应被启用。
+
+      例如，:yocto_git:`meta-virtualization </meta-virtualization>` 层定义了::
+
+         LAYER_FRAGMENT_RECOMMENDS_ANY = "meta-virtualization/container meta-virtualization/k8s meta-virtualization/virt meta-virtualization/xen"
+
+      这意味着，在该层被启用的同时，推荐启用这四个片段。
+
+      如果其中任何片段未被启用，:term:`OpenEmbedded 构建系统 <OpenEmbedded Build System>` 将发出警告，
+      除非设置了 :term:`LAYER_FRAGMENTS_OPTED_OUT` 变量以选择不启用它们。
+
+   :term:`LAYER_FRAGMENTS_OPTED_OUT`
+      可在 :term:`配置文件 <configuration file>` 中设置 :term:`LAYER_FRAGMENTS_OPTED_OUT` 变量，
+      以选择不启用某个 :term:`层 <layer>` 所做出的 :term:`配置片段 <configuration fragment>` 推荐。
+
+      例如::
+
+         LAYER_FRAGMENTS_OPTED_OUT = "meta-virtualization/container meta-virtualization/k8s"
+
+      这将忽略 :yocto_git:`meta-virtualization </meta-virtualization>` 层关于启用
+      ``meta-virtualization/container`` 和 ``meta-virtualization/k8s`` 片段的推荐。
+
+   :term:`LAYER_PASSTHROUGH_VARS_PREFIXES`
+      见《BitBake 手册》的 :term:`bitbake:LAYER_PASSTHROUGH_VARS_PREFIXES`。
+
    :term:`LAYERDEPENDS`
       此层依赖的层列表，以空格分隔，可在层名后附加所需版本。例如::
 
@@ -4371,8 +4399,8 @@
       在 layer.conf 中提供当前层路径。
       文件之外不可用，引用在该文件解析完成时立即展开。
 
-   :term:`LAYERDIR_RE`
-      见《BitBake 手册》的 :term:`bitbake:LAYERDIR_RE`。
+   :term:`LAYERNAME`
+      见《BitBake 手册》的 :term:`bitbake:LAYERNAME`。
 
    :term:`LAYERRECOMMENDS`
       推荐与本层一起使用的层列表，以空格分隔。

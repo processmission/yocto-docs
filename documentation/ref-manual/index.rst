@@ -15,6 +15,7 @@ Yocto Project Reference Manual
    terms
    release-process
    structure
+   layers
    classes
    tasks
    fragments

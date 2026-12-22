@@ -5877,6 +5877,41 @@ system and gives an overview of their function and contents.
       See the :ref:`ref-classes-grub-efi` class for more
       information on how this variable is used.
 
+   :term:`LAYER_FRAGMENT_RECOMMENDS_ANY`
+      The :term:`LAYER_FRAGMENT_RECOMMENDS_ANY` variable can be set in the
+      :ref:`structure-conf-layer.conf` file to contain a list of recommended
+      :term:`configuration fragments <Configuration Fragment>` to enable when
+      the layer defining it is enabled (i.e. added to :term:`BBLAYERS`).
+
+      For example, the :yocto_git:`meta-virtualization </meta-virtualization>`
+      layer defines::
+
+         LAYER_FRAGMENT_RECOMMENDS_ANY = "meta-virtualization/container meta-virtualization/k8s meta-virtualization/virt meta-virtualization/xen"
+
+      This means that these four fragments are recommended to be enabled
+      alongside the layer being enabled itself.
+
+      The :term:`OpenEmbedded Build System` will emit a warning if any of those
+      fragments are not enabled, unless the :term:`LAYER_FRAGMENTS_OPTED_OUT`
+      variable is set to opt out of them.
+
+   :term:`LAYER_FRAGMENTS_OPTED_OUT`
+      The :term:`LAYER_FRAGMENTS_OPTED_OUT` variable can be set from a
+      :term:`configuration file` to opt out of a :term:`configuration fragment`
+      recommendation done by a :term:`layer`.
+
+      For example::
+
+         LAYER_FRAGMENTS_OPTED_OUT = "meta-virtualization/container meta-virtualization/k8s"
+
+      This would ignore the recommendation done by the
+      :yocto_git:`meta-virtualization </meta-virtualization>` layer to enable
+      the ``meta-virtualization/container`` and ``meta-virtualization/k8s``
+      fragments.
+
+   :term:`LAYER_PASSTHROUGH_VARS_PREFIXES`
+      See :term:`bitbake:LAYER_PASSTHROUGH_VARS_PREFIXES` in the BitBake User Manual.
+
    :term:`LAYERDEPENDS`
       Lists the layers, separated by spaces, on which this layer depends.
       Optionally, you can specify a specific layer version for a dependency
@@ -5899,8 +5934,8 @@ system and gives an overview of their function and contents.
       available outside of ``layer.conf`` and references are expanded
       immediately when parsing of the file completes.
 
-   :term:`LAYERDIR_RE`
-      See :term:`bitbake:LAYERDIR_RE` in the BitBake manual.
+   :term:`LAYERNAME`
+      See :term:`bitbake:LAYERNAME` in the BitBake User Manual.
 
    :term:`LAYERRECOMMENDS`
       Lists the layers, separated by spaces, recommended for use with this
