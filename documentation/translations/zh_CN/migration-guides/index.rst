@@ -11,6 +11,7 @@
 .. toctree::
 
    migration-general
+   release-6.2
    release-6.1
    release-6.0
    release-5.3
