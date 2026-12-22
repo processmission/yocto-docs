@@ -533,9 +533,9 @@
       "translation_sha256": "c3d3e96894e0fc5bb49ff58553d607bba40a1cb96e19d74ab1197d3943734331"
     },
     "migration-guides/release-6.1.rst": {
-      "upstream_sha256": "4c04688af87aa769a43695f0195ed08f6934ff22f7d743fd797355bc4e475813",
-      "source_sha256": "4c04688af87aa769a43695f0195ed08f6934ff22f7d743fd797355bc4e475813",
-      "translation_sha256": "c5cdbaa3fa8ee43d8a0b17c8eb5924688fea80a36ceaa6b9ae19b3c0a0301581"
+      "upstream_sha256": "7c6f801d36c42163667c3e21f95e58b1df2825cd6acfd020e39dfe6df43c470a",
+      "source_sha256": "7c6f801d36c42163667c3e21f95e58b1df2825cd6acfd020e39dfe6df43c470a",
+      "translation_sha256": "78d3116034ed8d6a51a4fd5fe0646153ef11cf6d2b3f5b198031c6c0ec536832"
     },
     "migration-guides/release-notes-3.4.1.rst": {
       "upstream_sha256": "f0db17fd4a5c0abe911dc70767fa4839c1ef7f5cb50af5ab8ce2b66fc25a1da5",
@@ -1017,10 +1017,15 @@
       "source_sha256": "074d94dc1c86b51803667d1b16cfe84f2ff5f265619bb1d0b0e219ba3a332049",
       "translation_sha256": "80fc03a40f8d5f201ceb683c1c467cb906171203102f677aab7449e41612b3f8"
     },
+    "migration-guides/release-notes-6.1.1.rst": {
+      "upstream_sha256": "afde9e0f69c611e2171032781b38cc5a243a15a135d22547a1b0399c5ca993af",
+      "source_sha256": "afde9e0f69c611e2171032781b38cc5a243a15a135d22547a1b0399c5ca993af",
+      "translation_sha256": "0b4798ad6c7e535b7b8f2f72f074088c899ad6818a4de54c74aa6ba32431f90c"
+    },
     "migration-guides/release-notes-6.1.rst": {
-      "upstream_sha256": "6983ce8ffad2fc313d19374dd63bce92519c90f9d646265b85e1c019ea406fbe",
-      "source_sha256": "6983ce8ffad2fc313d19374dd63bce92519c90f9d646265b85e1c019ea406fbe",
-      "translation_sha256": "fb17eb45e54dffecdde5816572e4a548c55b5e694cd15240cdae9724ae408179"
+      "upstream_sha256": "72bd27813fd6103dc956c9c24b76eb196658789fab5bd011dfa2d68f7d4cac4f",
+      "source_sha256": "72bd27813fd6103dc956c9c24b76eb196658789fab5bd011dfa2d68f7d4cac4f",
+      "translation_sha256": "15e02b3ce534f08451aa30997a530dfe8cf40937fec9e4debbec6eb8bb7f10b2"
     },
     "overview-manual/concepts.rst": {
       "upstream_sha256": "42136611b5ce2baced961cb852d8cf6df4b14fe7b2d741e68f5594280a039dd2",

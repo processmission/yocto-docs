@@ -8,3 +8,4 @@
 
    release-notes-6.1
    migration-6.1
+   release-notes-6.1.1
